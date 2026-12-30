@@ -1,0 +1,8 @@
+newmtl rubber
+Kd 0.105 0.125 0.15
+newmtl graphite
+Kd 0.18 0.22 0.26
+newmtl metal
+Kd 0.60 0.67 0.71
+newmtl accent
+Kd 1.0 0.65 0.12
